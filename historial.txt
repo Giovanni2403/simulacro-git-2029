@@ -1,0 +1,18 @@
+* 2a6987f Actualizar pie de pagina. Closes #2
+*   84e8fd3 Resolver conflicto de contacto
+|\  
+| * 2834d3f Update contact email address in contacto.html
+* | eb7dd86 Cambiar correo en local
+|/  
+*   5c71cfd Resolver el conflicto del eslogan
+|\  
+| * fe57ec8 Cambiar eslogan en rama eslogan
+* | 84e6316 Cambiar eslogan en main
+|/  
+*   b1ef443 Merge pull request #1 from Giovanni2403/novedades
+|\  
+| * 50e5dbc Añadir la proxima pelicula
+|/  
+* c3b0149 Añadir mi película
+* f2d2c3c Añadir el README
+* 5de584a Commit inicial CODIGO
